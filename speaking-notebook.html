@@ -37,6 +37,13 @@
   <script>
     // 数组按添加时间倒序排列（最新的在最前面），显示时直接按数组顺序展示。
     const words = [
+      {type:"word",word:"overall",ipa:"/ˌoʊvərˈɔːl/",part:"形容词 / 副词 adjective / adverb",meaning:"adj. 总体的；全面的；综合的；adv. 总的来说；总体上（overall fitness 表示整体体能或综合身体素质）",scene:"评价整体情况与综合体能",example:"My goal is to improve my overall fitness.",translation:"我的目标是提升整体体能。"},
+      {type:"word",word:"aim",ipa:"/eɪm/",part:"动词 / 名词 verb / noun",meaning:"v. 力求；以……为目标；瞄准；n. 目标；目的；瞄准（aim for + 名词：争取达到或获得……；aim to do：力争做……）",scene:"表达目标与努力方向",example:"I’m aiming for a higher score on my next English test.",translation:"我正争取在下次英语考试中取得更高的分数。"},
+      {type:"word",word:"certification",ipa:"/ˌsɝːtɪfɪˈkeɪʃən/",part:"名词 noun",meaning:"认证；资格认证；合格证明（强调正式确认达到某项标准或具备某种资格；certificate 通常指具体的证书）",scene:"谈论职业资格与技能认证",example:"She earned her certification as a personal trainer last year.",translation:"她去年取得了私人健身教练资格认证。"},
+      {type:"word",word:"smoothly",ipa:"/ˈsmuːðli/",part:"副词 adverb",meaning:"顺利地；平稳地；流畅地",scene:"描述进展、运行或表达方式",example:"The presentation went smoothly from start to finish.",translation:"这次演示从头到尾都很顺利。"},
+      {type:"word",word:"muscle",ipa:"/ˈmʌsəl/",part:"名词 noun",meaning:"肌肉；肌肉组织；力量（build muscle 表示增肌、增加肌肉量；泛指肌肉组织时 muscle 通常不可数）",scene:"谈论身体、力量与健身目标",example:"He wants to build muscle and feel stronger.",translation:"他想增肌，让自己更有力量。"},
+      {type:"phrase",word:"right after",ipa:"/raɪt ˈæftər/",part:"短语 time expression",meaning:"紧接着；就在……之后（强调时间间隔很短；后接名词、动名词或从句）",scene:"说明紧接着发生的事情",example:"I’ll call you right after I finish work.",translation:"我一下班就给你打电话。"},
+      {type:"phrase",word:"get in shape",ipa:"/ɡet ɪn ʃeɪp/",part:"短语 verb phrase",meaning:"让身体变得强健；改善体能；恢复良好的身体状态",scene:"谈论健身与体能目标",example:"I’ve started exercising regularly to get in shape.",translation:"为了改善体能，我开始规律锻炼了。"},
       {type:"word",word:"cautious",ipa:"/ˈkɔːʃəs/",part:"形容词 adjective",meaning:"谨慎的；小心的；有防备的（be cautious about / of ... 表示对……谨慎或警惕）",scene:"描述小心谨慎的态度或风险判断",example:"She was cautious about sharing her personal information online.",translation:"她对在网上分享个人信息很谨慎。"},
       {type:"word",word:"unless",ipa:"/ənˈles/",part:"连词 conjunction",meaning:"除非；如果不；若非（引导条件从句，相当于 if not）",scene:"表达条件、例外或前提",example:"I won’t go unless you come with me.",translation:"除非你和我一起去，否则我不会去。"},
       {type:"word",word:"specifically",ipa:"/spəˈsɪfɪkli/",part:"副词 adverb",meaning:"具体地；明确地；特别地；专门地",scene:"说明具体细节或特别指定",example:"She specifically asked for a room away from the elevator.",translation:"她特别要求要一间远离电梯的房间。"},
@@ -314,6 +321,13 @@
     ];
     // 单词展示高频搭配，词组展示相近表达或常用句型。
     const learningNotes = {
+      "overall":["overall fitness（整体体能；综合身体素质）","overall health（整体健康状况）","Overall, it went well（总的来说，进展顺利）"],
+      "aim":["aim for a goal（以某个目标为努力方向）","aim to improve（力争进步）","aim at a target（瞄准目标）"],
+      "certification":["earn / obtain certification（取得认证）","professional certification（专业资格认证）","a certificate（一本或一张具体的证书）"],
+      "smoothly":["go smoothly（进展顺利）","run smoothly（运行平稳）","speak smoothly（说话流畅）"],
+      "muscle":["build muscle（增肌；增加肌肉量）","muscle strength（肌肉力量）","pull a muscle（拉伤肌肉）"],
+      "right after":["right after work（下班后马上）","right after doing something（刚做完某事就……）","right after + 从句（就在……之后；如 right after I get home）"],
+      "get in shape":["get back in shape（恢复良好的身体状态）","be in shape（身体状态好；体能好）","stay in shape / keep in shape（保持良好的身体状态）"],
       "cautious":["be cautious about something / doing something（对某事／做某事很谨慎）","be cautious of someone / something（对某人／某物保持警惕）","a cautious approach（谨慎的做法）"],
       "unless":["unless otherwise stated（除非另有说明）","unless and until（除非并且直到）","unless it rains（除非下雨；条件从句中通常用一般现在时表示将来）"],
       "specifically":["specifically designed for（专为……设计）","more specifically（更具体地说）","be specifically about（具体涉及……）"],
