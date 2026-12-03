@@ -37,6 +37,13 @@
   <script>
     // 数组按添加时间倒序排列（最新的在最前面），显示时直接按数组顺序展示。
     const words = [
+      {type:"word",word:"restless",ipa:"/ˈrestləs/",part:"形容词 adjective",meaning:"焦躁不安的；坐立不安的；无法平静的；好动的",scene:"描述情绪、睡眠或无法安静的状态",example:"I felt restless all night and kept tossing and turning.",translation:"我一整晚都焦躁不安，辗转反侧。"},
+      {type:"word",word:"scroll",ipa:"/skroʊl/",part:"动词 / 名词 verb / noun",meaning:"v. 滚动（屏幕或页面）；刷手机；n. 滚动；卷轴（scroll through ... 表示浏览／刷……；scroll on your phone 表示刷手机）",scene:"描述使用手机或电脑浏览内容",example:"I often scroll through my phone before going to sleep.",translation:"我经常在睡前刷手机。"},
+      {type:"word",word:"afterward",ipa:"/ˈæftərwərd/",part:"副词 adverb",meaning:"之后；随后；后来（英式英语常拼作 afterwards）",scene:"说明某事发生之后的时间顺序",example:"We had dinner and afterward went for a walk.",translation:"我们吃了晚饭，之后去散步了。"},
+      {type:"word",word:"prime",ipa:"/praɪm/",part:"形容词 / 名词 / 动词 adjective / noun / verb",meaning:"adj. 首要的；最好的；主要的；n. 盛年；最佳时期；素数；v. 使准备好；为……做准备",scene:"表达优先级与最佳状态",example:"This is a prime location for street photography.",translation:"这里是街头摄影的绝佳地点。"},
+      {type:"word",word:"aspect",ipa:"/ˈæspekt/",part:"名词 noun",meaning:"方面；层面；（建筑等的）朝向；外观",scene:"分析事物的不同方面或层面",example:"The most important aspect of learning a language is regular practice.",translation:"学习一门语言最重要的方面是规律练习。"},
+      {type:"phrase",word:"turn down",ipa:"/tɜːrn daʊn/",part:"短语 phrasal verb",meaning:"拒绝（请求、邀请、提议等）；调低（音量、温度、灯光等）",scene:"表达拒绝或调节设备",example:"She turned down the job offer because it required too much travel.",translation:"她拒绝了那份工作邀约，因为它需要频繁出差。"},
+      {type:"phrase",word:"put off",ipa:"/pʊt ɔːf/",part:"短语 phrasal verb",meaning:"推迟；延迟；拖延；使反感或失去兴趣",scene:"描述推迟安排或产生抵触情绪",example:"Don’t put off studying until the night before the exam.",translation:"不要把学习拖到考试前一晚。"},
       {type:"word",word:"overall",ipa:"/ˌoʊvərˈɔːl/",part:"形容词 / 副词 adjective / adverb",meaning:"adj. 总体的；全面的；综合的；adv. 总的来说；总体上（overall fitness 表示整体体能或综合身体素质）",scene:"评价整体情况与综合体能",example:"My goal is to improve my overall fitness.",translation:"我的目标是提升整体体能。"},
       {type:"word",word:"aim",ipa:"/eɪm/",part:"动词 / 名词 verb / noun",meaning:"v. 力求；以……为目标；瞄准；n. 目标；目的；瞄准（aim for + 名词：争取达到或获得……；aim to do：力争做……）",scene:"表达目标与努力方向",example:"I’m aiming for a higher score on my next English test.",translation:"我正争取在下次英语考试中取得更高的分数。"},
       {type:"word",word:"certification",ipa:"/ˌsɝːtɪfɪˈkeɪʃən/",part:"名词 noun",meaning:"认证；资格认证；合格证明（强调正式确认达到某项标准或具备某种资格；certificate 通常指具体的证书）",scene:"谈论职业资格与技能认证",example:"She earned her certification as a personal trainer last year.",translation:"她去年取得了私人健身教练资格认证。"},
@@ -169,7 +176,6 @@
       {type:"word",word:"snap",ipa:"/snæp/",part:"动词 / 名词 / 形容词 verb / noun / adjective",meaning:"v. 拍照；啪地折断；突然发火；n. 咔嚓声；快照；adj. 仓促的；突然的",scene:"摄影、动作与情绪反应",example:"Snap a quick photo before the light changes.",translation:"光线变化前赶紧拍张照片。"},
       {type:"word",word:"lens",ipa:"/lenz/",part:"名词 noun",meaning:"镜头；透镜；（眼睛的）晶状体；观察事物的角度",scene:"摄影器材与观察方式",example:"This lens works well for portraits in low light.",translation:"这支镜头很适合在弱光下拍人像。"},
       {type:"word",word:"flash",ipa:"/flæʃ/",part:"名词 / 动词 / 形容词 noun / verb / adjective",meaning:"n. 闪光灯；闪光；短暂念头；v. 闪光；快速掠过；突然展示；adj. 快速的；闪光的",scene:"摄影、灯光与快速动作",example:"Turn off the flash when you’re taking photos in the museum.",translation:"在博物馆拍照时请关掉闪光灯。"},
-      {type:"word",word:"prime",ipa:"/praɪm/",part:"形容词 / 名词 / 动词 adjective / noun / verb",meaning:"adj. 首要的；最好的；主要的；n. 盛年；最佳时期；素数；v. 使准备好；为……做准备",scene:"表达优先级与最佳状态",example:"This is a prime location for street photography.",translation:"这里是街头摄影的绝佳地点。"},
       {type:"word",word:"zoom",ipa:"/zuːm/",part:"动词 / 名词 verb / noun",meaning:"v. 快速移动；（镜头）推近或拉远；n. 嗡嗡声；变焦；快速移动",scene:"摄影操作与快速移动",example:"Use the zoom to get a closer view of the details.",translation:"用变焦功能更近地查看细节。"},
       {type:"phrase",word:"get off",ipa:"/ɡet ɔːf/",part:"短语 phrasal verb",meaning:"下车；离开；（从工作中）下班；逃脱惩罚（get off work 表示下班）",scene:"交通、工作与离开",example:"What time do you get off work today?",translation:"你今天几点下班？"},
       {type:"word",word:"portrait",ipa:"/ˈpɔːrtrət/",part:"名词 noun",meaning:"肖像；肖像画；人像照片；对某人或某事的生动描述",scene:"摄影与艺术",example:"She commissioned a portrait of her grandparents.",translation:"她请人画了一幅祖父母的肖像。"},
@@ -321,6 +327,12 @@
     ];
     // 单词展示高频搭配，词组展示相近表达或常用句型。
     const learningNotes = {
+      "restless":["feel restless（感到焦躁不安）","a restless night（辗转难眠的一夜）","grow restless（变得坐立不安）"],
+      "scroll":["scroll through your phone（刷手机；浏览手机内容）","scroll through social media（刷社交媒体）","scroll down / up（向下／向上滚动）"],
+      "afterward":["shortly afterward（不久之后）","afterward, ...（之后，……；常用于承接前一句）","afterwards（英式拼写，意思相同）"],
+      "aspect":["an important aspect of（……的重要方面）","every aspect of（……的各个方面）","consider all aspects（考虑所有方面）"],
+      "turn down":["turn down an offer / invitation（拒绝提议／邀请）","turn down the volume / heat（调低音量／温度）","turn someone down（拒绝某人；常指拒绝其请求或表白）"],
+      "put off":["put off doing something（推迟做某事）","put off a decision / meeting（推迟决定／会议）","be put off by something（因某事感到反感或失去兴趣）"],
       "overall":["overall fitness（整体体能；综合身体素质）","overall health（整体健康状况）","Overall, it went well（总的来说，进展顺利）"],
       "aim":["aim for a goal（以某个目标为努力方向）","aim to improve（力争进步）","aim at a target（瞄准目标）"],
       "certification":["earn / obtain certification（取得认证）","professional certification（专业资格认证）","a certificate（一本或一张具体的证书）"],
