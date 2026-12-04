@@ -37,6 +37,9 @@
   <script>
     // 数组按添加时间倒序排列（最新的在最前面），显示时直接按数组顺序展示。
     const words = [
+      {type:"word",word:"rush-hour",ipa:"/ˈrʌʃ aʊər/",part:"形容词 adjective",meaning:"交通高峰时段的；上下班高峰期的（作定语时常写作 rush-hour；名词 rush hour 表示交通高峰时段）",scene:"描述高峰期的交通与通勤",example:"I leave home early to avoid the rush-hour traffic.",translation:"我早早出门，以避开高峰期的交通拥堵。"},
+      {type:"phrase",word:"burn fat",ipa:"/bɝːn fæt/",part:"短语 verb phrase",meaning:"燃烧脂肪；消耗脂肪（fat 泛指脂肪时通常不可数）",scene:"谈论运动与身体能量消耗",example:"Your body can burn fat for energy during exercise.",translation:"运动时，身体可以消耗脂肪来供能。"},
+      {type:"phrase",word:"commit to doing sth / commit to sth",ipa:"/kəˈmɪt tuː/",part:"短语 verb phrase",meaning:"承诺做某事；决定投入某事并坚持（to 是介词，后接名词或动名词；sth 是 something 的缩写）",scene:"表达承诺、投入与长期坚持",example:"I’ve committed to exercising three times a week, and I’m ready to commit to this plan.",translation:"我已承诺每周锻炼三次，也准备好投入并坚持这个计划。"},
       {type:"word",word:"restless",ipa:"/ˈrestləs/",part:"形容词 adjective",meaning:"焦躁不安的；坐立不安的；无法平静的；好动的",scene:"描述情绪、睡眠或无法安静的状态",example:"I felt restless all night and kept tossing and turning.",translation:"我一整晚都焦躁不安，辗转反侧。"},
       {type:"word",word:"scroll",ipa:"/skroʊl/",part:"动词 / 名词 verb / noun",meaning:"v. 滚动（屏幕或页面）；刷手机；n. 滚动；卷轴（scroll through ... 表示浏览／刷……；scroll on your phone 表示刷手机）",scene:"描述使用手机或电脑浏览内容",example:"I often scroll through my phone before going to sleep.",translation:"我经常在睡前刷手机。"},
       {type:"word",word:"afterward",ipa:"/ˈæftərwərd/",part:"副词 adverb",meaning:"之后；随后；后来（英式英语常拼作 afterwards）",scene:"说明某事发生之后的时间顺序",example:"We had dinner and afterward went for a walk.",translation:"我们吃了晚饭，之后去散步了。"},
@@ -311,7 +314,7 @@
       {type:"word",word:"rusty",ipa:"/ˈrʌsti/",part:"形容词 adjective",meaning:"生锈的；（技能）生疏的",scene:"描述物品或技能状态",example:"My French is a little rusty after the break.",translation:"休息一段时间后，我的法语有点生疏了。"},
       {type:"word",word:"drizzling",ipa:"/ˈdrɪzəlɪŋ/",part:"形容词 adjective",meaning:"下着毛毛雨的；细雨蒙蒙的",scene:"描述天气",example:"It’s drizzling, so take an umbrella.",translation:"外面下着毛毛雨，带把伞吧。"},
       {type:"word",word:"upstairs",ipa:"/ˌʌpˈsterz/",part:"副词 adverb",meaning:"在楼上；往楼上",scene:"指示位置或方向",example:"The meeting room is upstairs on the left.",translation:"会议室在楼上左边。"},
-      {type:"word",word:"downstairs",ipa:"/ˌdaʊnˈsterz/",part:"副词 adverb",meaning:"在楼下；往楼下",scene:"指示位置或方向",example:"I’ll wait for you downstairs by the entrance.",translation:"我在入口旁的楼下等你。"},
+      {type:"word",word:"downstairs",ipa:"/ˌdaʊnˈsterz/",part:"副词 adverb",meaning:"在楼下；往楼下；在……的楼下（downstairs from + 地点，表示相对于某处位于楼下）",scene:"指示位置或方向",example:"I’ll wait for you downstairs by the entrance.\nThere’s a café downstairs from my office.",translation:"我在入口旁的楼下等你。\n我的办公室楼下有一家咖啡馆。"},
       {type:"word",word:"dizzy",ipa:"/ˈdɪzi/",part:"形容词 adjective",meaning:"头晕的；眩晕的",scene:"描述身体感受",example:"I felt dizzy after standing up too quickly.",translation:"起身太快后我感到头晕。"},
       {type:"word",word:"light-headed",ipa:"/ˌlaɪt ˈhedɪd/",part:"形容词 adjective",meaning:"头晕目眩的；感觉要晕倒的",scene:"描述身体感受",example:"I’m feeling light-headed, so I need to sit down.",translation:"我感觉头晕目眩，需要坐下来。"},
       {type:"word",word:"semester",ipa:"/səˈmestɚ/",part:"名词 noun",meaning:"学期（通常为半年制的一段教学时间）",scene:"校园学习",example:"I’m taking three classes this semester.",translation:"这学期我选了三门课。"},
@@ -327,6 +330,9 @@
     ];
     // 单词展示高频搭配，词组展示相近表达或常用句型。
     const learningNotes = {
+      "rush-hour":["rush-hour traffic（高峰期的交通）","rush-hour commuters（高峰期通勤者）","during rush hour（在交通高峰时段；此处 rush hour 作名词，不加连字符）"],
+      "burn fat":["burn fat for energy（消耗脂肪来供能）","burn calories（消耗热量）","lose body fat（减少体脂）"],
+      "commit to doing sth / commit to sth":["commit to exercising regularly（承诺并坚持规律锻炼）","commit to a plan（承诺执行并投入一个计划）","be committed to doing something（致力于做某事）；to 后接动名词，不能接动词原形"],
       "restless":["feel restless（感到焦躁不安）","a restless night（辗转难眠的一夜）","grow restless（变得坐立不安）"],
       "scroll":["scroll through your phone（刷手机；浏览手机内容）","scroll through social media（刷社交媒体）","scroll down / up（向下／向上滚动）"],
       "afterward":["shortly afterward（不久之后）","afterward, ...（之后，……；常用于承接前一句）","afterwards（英式拼写，意思相同）"],
@@ -404,7 +410,7 @@
       "rusty":["get rusty（变得生疏／生锈）","be rusty at something（对某事生疏）","rusty metal（生锈的金属）"],
       "drizzling":["start drizzling（开始下毛毛雨）","still drizzling（仍在下毛毛雨）","drizzle lightly（下着小雨）"],
       "upstairs":["go upstairs（上楼）","live upstairs（住在楼上）","the upstairs bedroom（楼上的卧室）"],
-      "downstairs":["go downstairs（下楼）","wait downstairs（在楼下等）","the downstairs bathroom（楼下的洗手间）"],
+      "downstairs":["go downstairs（下楼）","wait downstairs（在楼下等）","the downstairs bathroom（楼下的洗手间）","downstairs from my office（在我的办公室楼下）；downstairs from + 地点（在……的楼下）"],
       "dizzy":["feel dizzy（感到头晕）","get dizzy（开始头晕）","a dizzy spell（一阵眩晕）"],
       "light-headed":["feel light-headed（感到头晕目眩）","become light-headed（变得头晕）","slightly light-headed（有点头晕）"],
       "semester":["this semester（这学期）","the fall semester（秋季学期）","the end of the semester（学期末）"],
