@@ -37,6 +37,11 @@
   <script>
     // 数组按添加时间倒序排列（最新的在最前面），显示时直接按数组顺序展示。
     const words = [
+      {type:"word",word:"workout",ipa:"/ˈwɝːkaʊt/",part:"名词 noun",meaning:"一次锻炼；一节训练（名词 workout 写成一个词；表示“锻炼”的动词短语 work out 分开写）",scene:"谈论健身与训练安排",example:"I usually do a quick workout before breakfast.",translation:"我通常在早餐前快速锻炼一会儿。"},
+      {type:"word",word:"refreshing",ipa:"/rɪˈfreʃɪŋ/",part:"形容词 adjective",meaning:"使人神清气爽的；令人耳目一新的",scene:"描述提神的体验或令人欣喜的变化",example:"A cool shower feels refreshing after a workout.",translation:"锻炼后冲个凉水澡让人神清气爽。"},
+      {type:"word",word:"mental",ipa:"/ˈmentəl/",part:"形容词 adjective",meaning:"心理的；精神的；与思维有关的",scene:"谈论心理健康、思维与专注力",example:"Regular exercise can improve your mental health.",translation:"规律锻炼有助于改善心理健康。"},
+      {type:"word",word:"downside",ipa:"/ˈdaʊnsaɪd/",part:"名词 noun",meaning:"缺点；不利的一面（the downside of ... 表示某事的弊端）",scene:"权衡利弊或指出缺点",example:"The only downside of this gym is that it gets crowded after work.",translation:"这家健身房唯一的缺点是下班后会很挤。"},
+      {type:"phrase",word:"hit the gym",ipa:"/hɪt ðə dʒɪm/",part:"短语 verb phrase",meaning:"去健身房锻炼（口语表达）",scene:"谈论健身习惯与运动计划",example:"I usually hit the gym on my way home from work.",translation:"我通常在下班回家的路上去健身房锻炼。"},
       {type:"word",word:"rush-hour",ipa:"/ˈrʌʃ aʊər/",part:"形容词 adjective",meaning:"交通高峰时段的；上下班高峰期的（作定语时常写作 rush-hour；名词 rush hour 表示交通高峰时段）",scene:"描述高峰期的交通与通勤",example:"I leave home early to avoid the rush-hour traffic.",translation:"我早早出门，以避开高峰期的交通拥堵。"},
       {type:"phrase",word:"burn fat",ipa:"/bɝːn fæt/",part:"短语 verb phrase",meaning:"燃烧脂肪；消耗脂肪（fat 泛指脂肪时通常不可数）",scene:"谈论运动与身体能量消耗",example:"Your body can burn fat for energy during exercise.",translation:"运动时，身体可以消耗脂肪来供能。"},
       {type:"phrase",word:"commit to doing sth / commit to sth",ipa:"/kəˈmɪt tuː/",part:"短语 verb phrase",meaning:"承诺做某事；决定投入某事并坚持（to 是介词，后接名词或动名词；sth 是 something 的缩写）",scene:"表达承诺、投入与长期坚持",example:"I’ve committed to exercising three times a week, and I’m ready to commit to this plan.",translation:"我已承诺每周锻炼三次，也准备好投入并坚持这个计划。"},
@@ -330,6 +335,11 @@
     ];
     // 单词展示高频搭配，词组展示相近表达或常用句型。
     const learningNotes = {
+      "workout":["do a quick workout（快速锻炼一会儿）","a full-body workout（全身训练）","a workout routine（固定的锻炼计划）"],
+      "refreshing":["a refreshing drink（清爽解渴的饮料）","a refreshing breeze（令人神清气爽的微风）","a refreshing change（让人耳目一新的变化）"],
+      "mental":["mental health（心理健康）","mental fatigue（精神疲劳）","mental arithmetic（心算）"],
+      "downside":["the downside of something（某事的不利之处）","a potential downside（潜在的缺点）","on the downside（说到不利的一面）"],
+      "hit the gym":["go to the gym（去健身房）","work out at the gym（在健身房锻炼）","head to the gym（动身去健身房）"],
       "rush-hour":["rush-hour traffic（高峰期的交通）","rush-hour commuters（高峰期通勤者）","during rush hour（在交通高峰时段；此处 rush hour 作名词，不加连字符）"],
       "burn fat":["burn fat for energy（消耗脂肪来供能）","burn calories（消耗热量）","lose body fat（减少体脂）"],
       "commit to doing sth / commit to sth":["commit to exercising regularly（承诺并坚持规律锻炼）","commit to a plan（承诺执行并投入一个计划）","be committed to doing something（致力于做某事）；to 后接动名词，不能接动词原形"],
@@ -552,6 +562,8 @@
       "work through":["work through a problem（解决问题）","work through difficulties（克服困难）","work through a checklist（逐项完成清单）"],
     };
     const wordForms = {
+      "refreshing":["refresh（动词：使恢复精神；刷新）","refreshed（形容词：恢复精神的）","refreshingly（副词：令人耳目一新地）"],
+      "mental":["mentally（副词：在心理或思维上）","mentality（名词：心态；思维方式）"],
       "billiards":["billiards（名词：台球运动）","billiard（形容词：台球的）"],
       "rusty":["rust（名词：锈；动词：生锈）","rustily（副词：生疏地）","rustiness（名词：生锈；生疏）"],
       "drizzling":["drizzle（动词／名词：下毛毛雨；毛毛雨）","drizzly（形容词：下毛毛雨的）"],
