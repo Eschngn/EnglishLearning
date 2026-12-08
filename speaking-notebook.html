@@ -37,6 +37,7 @@
   <script>
     // 数组按添加时间倒序排列（最新的在最前面），显示时直接按数组顺序展示。
     const words = [
+      {type:"phrase",word:"on duty",ipa:"/ɑːn ˈduːti/",part:"短语 phrase",meaning:"值班；在岗；正在执行任务（on support duty 表示值支持班、负责提供技术支持；反义 off duty 表示下班、不当值）",scene:"说明谁在值班或负责值守",example:"I’m on support duty this weekend, so I can’t leave the city.",translation:"这周末我值支持班，所以不能离开本市。"},
       {type:"word",word:"workout",ipa:"/ˈwɝːkaʊt/",part:"名词 noun",meaning:"一次锻炼；一节训练（名词 workout 写成一个词；表示“锻炼”的动词短语 work out 分开写）",scene:"谈论健身与训练安排",example:"I usually do a quick workout before breakfast.",translation:"我通常在早餐前快速锻炼一会儿。"},
       {type:"word",word:"refreshing",ipa:"/rɪˈfreʃɪŋ/",part:"形容词 adjective",meaning:"使人神清气爽的；令人耳目一新的",scene:"描述提神的体验或令人欣喜的变化",example:"A cool shower feels refreshing after a workout.",translation:"锻炼后冲个凉水澡让人神清气爽。"},
       {type:"word",word:"mental",ipa:"/ˈmentəl/",part:"形容词 adjective",meaning:"心理的；精神的；与思维有关的",scene:"谈论心理健康、思维与专注力",example:"Regular exercise can improve your mental health.",translation:"规律锻炼有助于改善心理健康。"},
@@ -46,7 +47,7 @@
       {type:"phrase",word:"burn fat",ipa:"/bɝːn fæt/",part:"短语 verb phrase",meaning:"燃烧脂肪；消耗脂肪（fat 泛指脂肪时通常不可数）",scene:"谈论运动与身体能量消耗",example:"Your body can burn fat for energy during exercise.",translation:"运动时，身体可以消耗脂肪来供能。"},
       {type:"phrase",word:"commit to doing sth / commit to sth",ipa:"/kəˈmɪt tuː/",part:"短语 verb phrase",meaning:"承诺做某事；决定投入某事并坚持（to 是介词，后接名词或动名词；sth 是 something 的缩写）",scene:"表达承诺、投入与长期坚持",example:"I’ve committed to exercising three times a week, and I’m ready to commit to this plan.",translation:"我已承诺每周锻炼三次，也准备好投入并坚持这个计划。"},
       {type:"word",word:"restless",ipa:"/ˈrestləs/",part:"形容词 adjective",meaning:"焦躁不安的；坐立不安的；无法平静的；好动的",scene:"描述情绪、睡眠或无法安静的状态",example:"I felt restless all night and kept tossing and turning.",translation:"我一整晚都焦躁不安，辗转反侧。"},
-      {type:"word",word:"scroll",ipa:"/skroʊl/",part:"动词 / 名词 verb / noun",meaning:"v. 滚动（屏幕或页面）；刷手机；n. 滚动；卷轴（scroll through ... 表示浏览／刷……；scroll on your phone 表示刷手机）",scene:"描述使用手机或电脑浏览内容",example:"I often scroll through my phone before going to sleep.",translation:"我经常在睡前刷手机。"},
+      {type:"word",word:"scroll",ipa:"/skroʊl/",part:"动词 / 名词 verb / noun",meaning:"v. 滚动（屏幕或页面）；刷手机；n. 滚动；卷轴（scroll through one’s phone 表示刷自己的手机、翻看手机内容；scroll through ... 泛指浏览／刷……）",scene:"描述使用手机或电脑浏览内容",example:"I often scroll through my phone before going to sleep.",translation:"我经常在睡前刷手机。"},
       {type:"word",word:"afterward",ipa:"/ˈæftərwərd/",part:"副词 adverb",meaning:"之后；随后；后来（英式英语常拼作 afterwards）",scene:"说明某事发生之后的时间顺序",example:"We had dinner and afterward went for a walk.",translation:"我们吃了晚饭，之后去散步了。"},
       {type:"word",word:"prime",ipa:"/praɪm/",part:"形容词 / 名词 / 动词 adjective / noun / verb",meaning:"adj. 首要的；最好的；主要的；n. 盛年；最佳时期；素数；v. 使准备好；为……做准备",scene:"表达优先级与最佳状态",example:"This is a prime location for street photography.",translation:"这里是街头摄影的绝佳地点。"},
       {type:"word",word:"aspect",ipa:"/ˈæspekt/",part:"名词 noun",meaning:"方面；层面；（建筑等的）朝向；外观",scene:"分析事物的不同方面或层面",example:"The most important aspect of learning a language is regular practice.",translation:"学习一门语言最重要的方面是规律练习。"},
@@ -335,6 +336,7 @@
     ];
     // 单词展示高频搭配，词组展示相近表达或常用句型。
     const learningNotes = {
+      "on duty":["be on duty（在值班；当值）","on support duty（值支持班；负责提供支持）","off duty（下班；不当值）"],
       "workout":["do a quick workout（快速锻炼一会儿）","a full-body workout（全身训练）","a workout routine（固定的锻炼计划）"],
       "refreshing":["a refreshing drink（清爽解渴的饮料）","a refreshing breeze（令人神清气爽的微风）","a refreshing change（让人耳目一新的变化）"],
       "mental":["mental health（心理健康）","mental fatigue（精神疲劳）","mental arithmetic（心算）"],
@@ -344,7 +346,7 @@
       "burn fat":["burn fat for energy（消耗脂肪来供能）","burn calories（消耗热量）","lose body fat（减少体脂）"],
       "commit to doing sth / commit to sth":["commit to exercising regularly（承诺并坚持规律锻炼）","commit to a plan（承诺执行并投入一个计划）","be committed to doing something（致力于做某事）；to 后接动名词，不能接动词原形"],
       "restless":["feel restless（感到焦躁不安）","a restless night（辗转难眠的一夜）","grow restless（变得坐立不安）"],
-      "scroll":["scroll through your phone（刷手机；浏览手机内容）","scroll through social media（刷社交媒体）","scroll down / up（向下／向上滚动）"],
+      "scroll":["scroll through one’s phone（刷自己的手机；翻看手机内容）","scroll through social media（刷社交媒体）","scroll down / up（向下／向上滚动）"],
       "afterward":["shortly afterward（不久之后）","afterward, ...（之后，……；常用于承接前一句）","afterwards（英式拼写，意思相同）"],
       "aspect":["an important aspect of（……的重要方面）","every aspect of（……的各个方面）","consider all aspects（考虑所有方面）"],
       "turn down":["turn down an offer / invitation（拒绝提议／邀请）","turn down the volume / heat（调低音量／温度）","turn someone down（拒绝某人；常指拒绝其请求或表白）"],
