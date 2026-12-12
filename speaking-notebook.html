@@ -37,6 +37,8 @@
   <script>
     // 数组按添加时间倒序排列（最新的在最前面），显示时直接按数组顺序展示。
     const words = [
+      {type:"phrase",word:"on the bright side",ipa:"/ɑːn ðə braɪt saɪd/",part:"短语 phrase",meaning:"从好的方面看；往好处想",scene:"在困难或坏消息中看到积极的一面",example:"On the bright side, the weather should improve tomorrow.",translation:"往好处想，天气明天应该会好转。"},
+      {type:"phrase",word:"take it one step at a time",ipa:"/teɪk ɪt wʌn step æt ə taɪm/",part:"短语 phrase",meaning:"一步一步来；一次只处理一件事，从容应对",scene:"面对复杂或困难的任务时分步推进",example:"Don’t worry about the whole project—just take it one step at a time.",translation:"别为整个项目发愁——一步一步来就好。"},
       {type:"word",word:"cardio",ipa:"/ˈkɑːrdioʊ/",part:"名词 noun",meaning:"有氧运动；心肺训练",scene:"谈论运动类型与训练安排",example:"I do thirty minutes of cardio at the gym, then lift weights.",translation:"我在健身房做三十分钟有氧运动，然后练力量。"},
       {type:"word",word:"glutes",ipa:"/ɡluːts/",part:"名词复数 plural noun",meaning:"臀肌；臀部肌肉（含臀大肌、臀中肌和臀小肌）",scene:"谈论力量训练与身体部位",example:"Squats and lunges are great for building strong glutes.",translation:"深蹲和弓步对练出强壮的臀肌很有帮助。"},
       {type:"phrase",word:"on duty",ipa:"/ɑːn ˈduːti/",part:"短语 phrase",meaning:"值班；在岗；正在执行任务",scene:"说明谁在值班或负责值守",example:"I’m on support duty this weekend, so I can’t leave the city.",translation:"这周末我值支持班，所以不能离开本市。"},
@@ -338,6 +340,8 @@
     ];
     // 单词展示高频搭配，词组展示相近表达或常用句型。
     const learningNotes = {
+      "on the bright side":["look on the bright side（往好处想；看到积极面）","on the bright side, ...（用于引出积极的看法）","every cloud has a silver lining（黑暗中总有一线光明）"],
+      "take it one step at a time":["take things one step at a time（一步一步处理事情）","one step at a time（一步一步地）","take your time（慢慢来；别着急）"],
       "cardio":["do cardio（做有氧运动）","cardio workout（有氧训练）","cardio and strength training（有氧与力量训练）","cardiovascular exercise 的口语简称（cardiovascular = 心血管的）"],
       "glutes":["strong glutes（强壮的臀肌）","a glute workout（臀部训练）","glute bridges（臀桥；锻炼臀肌的动作）"],
       "on duty":["be on duty（在值班；当值）","on support duty（值支持班；负责提供支持）","off duty（下班；不当值）"],
