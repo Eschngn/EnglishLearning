@@ -38,6 +38,9 @@
   <script>
     // 数组按添加时间倒序排列（最新的在最前面），显示时直接按数组顺序展示。
     const words = [
+      {type:"word",word:"productive",ipa:"/prəˈdʌktɪv/",part:"形容词 adjective",meaning:"高效的；富有成效的；多产的",scene:"评价工作、学习的状态或某段时间的成果",example:"I had a really productive morning—I finished two reports before lunch.",translation:"我上午效率很高——午饭前完成了两份报告。"},
+      {type:"word",word:"fulfilling",ipa:"/fʊlˈfɪlɪŋ/",part:"形容词 adjective",meaning:"令人满足的；有成就感的；让人感到充实的",scene:"形容工作、经历或生活让人感到有意义和满足",example:"Volunteering at the animal shelter is really fulfilling.",translation:"在动物收容所做志愿者真的很有成就感。"},
+      {type:"phrase",word:"get...in",ipa:"/ɡet ... ɪn/",part:"短语 phrasal verb",meaning:"挤出时间做（某事）；抽空完成（某事）",scene:"在忙碌日程中见缝插针地安排锻炼、阅读或学习",example:"I try to get a workout in first thing in the morning.",translation:"我尽量一大早就把锻炼安排掉。"},
       {type:"word",word:"fatigue",ipa:"/fəˈtiːɡ/",part:"名词 noun",meaning:"疲劳；疲惫；倦怠（泛指疲劳时通常不可数）",scene:"描述身体或精神上筋疲力尽的状态",example:"After the long hike, a wave of fatigue hit me.",translation:"长途徒步后，一阵疲惫袭来。"},
       {type:"word",word:"genuine",ipa:"/ˈdʒenjuɪn/",part:"形容词 adjective",meaning:"真正的；真诚的；名副其实的",scene:"强调真实、诚恳或并非假冒",example:"She showed genuine interest in learning English.",translation:"她对学英语表现出了真正的兴趣。"},
       {type:"phrase",word:"from now on",ipa:"/frʌm naʊ ɑːn/",part:"短语 adverbial phrase",meaning:"从现在起；从此",scene:"表示从说话时开始的新安排或决定",example:"From now on, I’m going to exercise every morning.",translation:"从现在起，我打算每天早上锻炼。"},
@@ -344,6 +347,9 @@
     ];
     // 单词展示高频搭配，词组展示相近表达或常用句型。
     const learningNotes = {
+      "productive":["a productive day（高效的一天）","productive discussion（富有成效的讨论）","make productive use of time（高效利用时间）"],
+      "fulfilling":["a fulfilling career（有成就感的职业）","a fulfilling experience（令人满足的经历）","feel fulfilled（感到充实满足）"],
+      "get...in":["get a workout in（抽空锻炼）","get some reading in（抽空读点书）","get a word in（插话；找到开口机会）","get in（到达；到家，如 What time did you get in?）"],
       "fatigue":["muscle fatigue（肌肉疲劳）","mental fatigue（精神疲劳）","chronic fatigue（慢性疲劳）"],
       "genuine":["a genuine interest（真正的兴趣）","genuine emotion（真挚的感情）","genuine leather（真皮）"],
       "from now on":["from then on（从那时起）","from now on, ...（用于宣布从此刻开始的决定或安排）","starting today（从今天开始）"],
@@ -579,6 +585,8 @@
       "work through":["work through a problem（解决问题）","work through difficulties（克服困难）","work through a checklist（逐项完成清单）"],
     };
     const wordForms = {
+      "productive":["productively（副词：高效地；富有成效地）","productivity（名词：生产力；生产率；效率）","counterproductive（形容词：适得其反的；起反作用的）"],
+      "fulfilling":["fulfill / fulfil（动词：实现；履行；满足）","fulfilled（形容词：满足的；有成就感的）","fulfillment（名词：满足感；成就感；实现）"],
       "fatigue":["fatigued（形容词：疲惫的；筋疲力尽的）","fatiguing（形容词：令人疲劳的）"],
       "genuine":["genuinely（副词：真正地；真诚地）","genuineness（名词：真实；真诚）"],
       "cardio":["cardiovascular（形容词：心血管的；有氧的）","cardio-（前缀：与心脏有关的，如 cardiology 心脏病学）"],
