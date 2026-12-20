@@ -38,6 +38,8 @@
   <script>
     // 数组按添加时间倒序排列（最新的在最前面），显示时直接按数组顺序展示。
     const words = [
+      {type:"word",word:"snowfall",ipa:"/ˈsnoʊfɔːl/",part:"名词 noun",meaning:"降雪；降雪量；下雪（天气或降雪这一现象通常不可数）",scene:"谈论天气、降雪量与冬季景象",example:"The snowfall last night covered the whole street.",translation:"昨晚的降雪覆盖了整条街道。"},
+      {type:"word",word:"precious",ipa:"/ˈpreʃəs/",part:"形容词 adjective",meaning:"宝贵的；珍贵的；珍爱的；也可形容宝石、金属等贵重",scene:"形容值得珍惜的人、时间、回忆或物品",example:"These old photos are very precious to our family.",translation:"这些老照片对我们家来说非常珍贵。"},
       {type:"word",word:"productive",ipa:"/prəˈdʌktɪv/",part:"形容词 adjective",meaning:"高效的；富有成效的；多产的",scene:"评价工作、学习的状态或某段时间的成果",example:"I had a really productive morning—I finished two reports before lunch.",translation:"我上午效率很高——午饭前完成了两份报告。"},
       {type:"word",word:"fulfilling",ipa:"/fʊlˈfɪlɪŋ/",part:"形容词 adjective",meaning:"令人满足的；有成就感的；让人感到充实的",scene:"形容工作、经历或生活让人感到有意义和满足",example:"Volunteering at the animal shelter is really fulfilling.",translation:"在动物收容所做志愿者真的很有成就感。"},
       {type:"phrase",word:"get...in",ipa:"/ɡet ... ɪn/",part:"短语 phrasal verb",meaning:"挤出时间做（某事）；抽空完成（某事）",scene:"在忙碌日程中见缝插针地安排锻炼、阅读或学习",example:"I try to get a workout in first thing in the morning.",translation:"我尽量一大早就把锻炼安排掉。"},
@@ -347,6 +349,8 @@
     ];
     // 单词展示高频搭配，词组展示相近表达或常用句型。
     const learningNotes = {
+      "snowfall":["heavy snowfall（大雪；大量降雪）","light snowfall（小雪）","a snowfall of ten centimeters（十厘米的降雪量）"],
+      "precious":["precious time（宝贵的时间）","precious memories（珍贵的回忆）","precious metals / stones（贵金属／宝石）"],
       "productive":["a productive day（高效的一天）","productive discussion（富有成效的讨论）","make productive use of time（高效利用时间）"],
       "fulfilling":["a fulfilling career（有成就感的职业）","a fulfilling experience（令人满足的经历）","feel fulfilled（感到充实满足）"],
       "get...in":["get a workout in（抽空锻炼）","get some reading in（抽空读点书）","get a word in（插话；找到开口机会）","get in（到达；到家，如 What time did you get in?）"],
@@ -585,6 +589,8 @@
       "work through":["work through a problem（解决问题）","work through difficulties（克服困难）","work through a checklist（逐项完成清单）"],
     };
     const wordForms = {
+      "snowfall":["snow（名词：雪；动词：下雪）","snowy（形容词：下雪的；多雪的）"],
+      "precious":["preciously（副词：珍贵地；过度讲究地）","preciousness（名词：珍贵；宝贵）"],
       "productive":["productively（副词：高效地；富有成效地）","productivity（名词：生产力；生产率；效率）","counterproductive（形容词：适得其反的；起反作用的）"],
       "fulfilling":["fulfill / fulfil（动词：实现；履行；满足）","fulfilled（形容词：满足的；有成就感的）","fulfillment（名词：满足感；成就感；实现）"],
       "fatigue":["fatigued（形容词：疲惫的；筋疲力尽的）","fatiguing（形容词：令人疲劳的）"],
