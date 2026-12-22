@@ -889,7 +889,31 @@
       {id:"jenny-buffett-give-love-away",show:podcastShow,episode:podcastBuffettEpisode,type:"phrase",part:"短语 phrase",term:"give love away",ipa:"/ɡɪv ˈlʌv əˈweɪ/",meaning:"付出爱；把爱给出去",context:"The more you give love away, the more you get.（你付出的爱越多，收获的爱也越多。）"}
     ];
     podcastBuffettEntries.forEach(entry=>{entry.part=entry.part||"词性待补"});
-    podcastSeedEntries.unshift(...podcastBuffettEntries,...podcastFriendshipEntries);
+    const podcastMemesEpisode="2026年TikTok、Ins最红英语热梗，实在太好用了！",podcastMemesEntries=[
+      {id:"jenny-memes-thats-so-ai",show:podcastShow,episode:podcastMemesEpisode,type:"phrase",part:"口语短句 spoken phrase",term:"That's so AI",ipa:"/ðæts soʊ ˌeɪ ˈaɪ/",meaning:"实在太 AI 了；词义已泛化，不再只指人工智能，可用来吐槽虚假、尴尬、诡异、不自然、剧本痕迹重或违背人类常识的事物",context:"That influencer's apology feels so AI.（那个网红的道歉太 AI 了——虚假、尴尬又不自然。）"},
+      {id:"jenny-memes-polyester",show:podcastShow,episode:podcastMemesEpisode,type:"word",part:"名词 / 形容词 noun / adjective",term:"polyester",ipa:"/ˈpɑːliestər/",meaning:"涤纶；聚酯纤维；网络语境中形容文化、媒体或人设虚假、缺乏灵魂、刻意迎合算法，像流水线生产出来的",context:"This movie feels so polyester.（这部电影太 polyester 了——毫无灵魂、商业化痕迹过重，像是流水线上粗制滥造出来的产品。）"},
+      {id:"jenny-memes-aidr",show:podcastShow,episode:podcastMemesEpisode,type:"phrase",part:"缩写 abbreviation",term:"AI;DR",ipa:"/ˌeɪ aɪ ˌdiː ˈɑːr/",meaning:"AI 写的，懒得看；模仿 TL;DR（too long; didn't read），用来回绝一看就是 AI 生成、让人懒得读的内容",context:"Another long AI-written post? AI;DR.（又来一篇 AI 写的长文？AI 写的，懒得看。）"},
+      {id:"jenny-memes-tldr",show:podcastShow,episode:podcastMemesEpisode,type:"phrase",part:"缩写 abbreviation",term:"TL;DR",ipa:"/ˌtiː el ˌdiː ˈɑːr/",meaning:"too long; didn't read 的缩写：太长了，没看；AI;DR 就是模仿它造出来的",context:"TL;DR = Too long; didn't read.（太长了，没看。）"},
+      {id:"jenny-memes-lore",show:podcastShow,episode:podcastMemesEpisode,type:"word",part:"名词 noun",term:"lore",ipa:"/lɔːr/",meaning:"故事、背景、传说、八卦；在社交媒体上特指某人、某部作品或某件事背后有细节的来龙去脉",context:"What's the lore?（这背后有什么故事？到底有什么瓜？）"},
+      {id:"jenny-memes-lore-dump",show:podcastShow,episode:podcastMemesEpisode,type:"phrase",part:"名词短语 noun phrase",term:"lore dump",ipa:"/ˈlɔːr dʌmp/",meaning:"一股脑儿分享大量背景故事、个人往事或八卦；也可以说 lore dumping",context:"She did a 20-minute lore dump about her college years.（她用 20 分钟把大学往事一股脑儿全讲了。）"},
+      {id:"jenny-memes-drop-the-lore",show:podcastShow,episode:podcastMemesEpisode,type:"phrase",part:"短语 phrase",term:"drop the lore on XYZ",ipa:"/drɑːp ðə lɔːr ɑːn/",meaning:"快给我们讲讲……的来龙去脉；快爆料（XYZ 可换成具体的人或事）",context:"Drop the lore on that office drama—I want all the details.（快给我们讲讲那场办公室大戏的来龙去脉——我想听全部细节。）"},
+      {id:"jenny-memes-lowkenuinely",show:podcastShow,episode:podcastMemesEpisode,type:"word",part:"副词 adverb",term:"lowkenuinely",ipa:"/ˌloʊˈkɛnjuɪnli/",meaning:"lowkey + genuinely 的混成词；说真的、真的有点儿；像 really / very / extremely 一样加强语气，却带着不动声色、轻描淡写的语气",context:"I am lowkenuinely tired of this trend.（说真的，我已经有点受够这个潮流了。）"},
+      {id:"jenny-memes-cortisol",show:podcastShow,episode:podcastMemesEpisode,type:"word",part:"名词 noun",term:"cortisol",ipa:"/ˈkɔːrtɪsɔːl/",meaning:"皮质醇，人体主要的压力激素之一；Z 世代把它当作衡量日常情绪和压力的计量单位",context:"That meeting raised my cortisol.（那场会议让我皮质醇飙升。）"},
+      {id:"jenny-memes-cortisol-spike",show:podcastShow,episode:podcastMemesEpisode,type:"phrase",part:"名词短语 noun phrase",term:"cortisol spike",ipa:"/ˈkɔːrtɪsɔːl spaɪk/",meaning:"皮质醇飙升、压力山大；夸张形容突然袭来的替人尴尬、震惊或轻微恐慌",context:"Watching that awkward clip gave me a cortisol spike.（看那个尴尬视频让我皮质醇飙升。）"},
+      {id:"jenny-memes-high-cortisol",show:podcastShow,episode:podcastMemesEpisode,type:"phrase",part:"形容词短语 adjective phrase",term:"high cortisol",ipa:"/ˌhaɪ ˈkɔːrtɪsɔːl/",meaning:"容易焦虑、动不动就应激、紧绷感十足（也写作 high-cortisol）",context:"She's so high cortisol—she panics over every tiny email.（她太紧绷了，一封小邮件都能让她焦虑。）"},
+      {id:"jenny-memes-low-cortisol",show:podcastShow,episode:podcastMemesEpisode,type:"phrase",part:"形容词短语 adjective phrase",term:"low cortisol",ipa:"/ˌloʊ ˈkɔːrtɪsɔːl/",meaning:"情绪稳定、不为外界所扰、松弛感拉满（也写作 low-cortisol）",context:"Nothing bothers him; he's so low cortisol.（什么都不影响他，他松弛感拉满。）"},
+      {id:"jenny-memes-unc",show:podcastShow,episode:podcastMemesEpisode,type:"word",part:"名词 noun",term:"unc",ipa:"/ʌŋk/",meaning:"uncle 的缩写；年轻人用来调侃显得上了年纪、不够酷、跟不上潮流的人（不一定真的年纪大，也可以形容女性）",context:"You still use Facebook? Okay, unc.（你还在用 Facebook？好吧，大叔。）"},
+      {id:"jenny-memes-giving-unc-vibes",show:podcastShow,episode:podcastMemesEpisode,type:"phrase",part:"口语短语 spoken phrase",term:"giving unc vibes",ipa:"/ˌɡɪvɪŋ ʌŋk ˈvaɪbz/",meaning:"很有大叔感、显得过时了；giving ... vibes 是流行说法，用来描述某种气质",context:"Her sandals are giving major unc vibes.（她穿的凉鞋很有大叔感，显得过时了。）"},
+      {id:"jenny-memes-mcdonalds-burger-bite",show:podcastShow,episode:podcastMemesEpisode,type:"phrase",part:"网络梗 internet meme",term:"McDonald's CEO Burger Bite",ipa:"/məkˈdɑːnəldz ˌsiː iː ˈoʊ ˈbɜːrɡər baɪt/",meaning:"麦当劳 CEO 试吃汉堡名场面：2026 年 3 月，麦当劳 CEO 试吃新品 Big Arch 汉堡时只咬了极小一口，被全网调侃；汉堡王、温迪、A&W 等高管随后用大口吃自家汉堡来回应",context:"The McDonald's CEO Burger Bite became a meme overnight.（麦当劳 CEO 试吃汉堡的名场面一夜之间成了梗。）"},
+      {id:"jenny-memes-7x7-49",show:podcastShow,episode:podcastMemesEpisode,type:"phrase",part:"网络暗号 internet slang",term:"7 × 7 = 49",ipa:"/ˌsevən taɪmz ˈsevən ɪˈkwəlz ˈfɔːrti naɪn/",meaning:"TikTok 评论区的圈内暗号，用来表达高度赞美，意思是“绝美、颜值爆表、无可挑剔”",context:"This outfit is giving 7×7=49.（这身穿搭简直绝了！）"},
+      {id:"jenny-memes-coded",show:podcastShow,episode:podcastMemesEpisode,type:"word",part:"后缀 suffix",term:"-coded",ipa:"/ˈkoʊdɪd/",meaning:"加在词后，形容某人或某物不一定真正属于某个类别，却自带某种气质、风格或属性",context:"The whole café is so cottagecore-coded.（整家咖啡馆都自带田园复古感。）"},
+      {id:"jenny-memes-me-coded",show:podcastShow,episode:podcastMemesEpisode,type:"word",part:"形容词 adjective",term:"me-coded",ipa:"/ˌmiː ˈkoʊdɪd/",meaning:"长在我的审美上、太有我的风格了、简直就是我",context:"That song is so me-coded.（那首歌简直就是我的写照。）"},
+      {id:"jenny-memes-cortisol-coded",show:podcastShow,episode:podcastMemesEpisode,type:"word",part:"形容词 adjective",term:"cortisol-coded",ipa:"/ˈkɔːrtɪsɔːl ˈkoʊdɪd/",meaning:"自带紧绷感、让人感觉压力山大",context:"That crowded office is so cortisol-coded.（那个拥挤的办公室让人压力山大。）"},
+      {id:"jenny-memes-main-character-coded",show:podcastShow,episode:podcastMemesEpisode,type:"word",part:"形容词 adjective",term:"main character-coded",ipa:"/ˈmeɪn ˌkærəktər ˈkoʊdɪd/",meaning:"自带主角光环、很有主角既视感",context:"She walked in looking totally main character-coded.（她一走进来就自带主角光环。）"},
+      {id:"jenny-memes-old-money-coded",show:podcastShow,episode:podcastMemesEpisode,type:"word",part:"形容词 adjective",term:"old money-coded",ipa:"/ˌoʊld ˈmʌni ˈkoʊdɪd/",meaning:"自带老钱风气质、低调贵气",context:"His quiet beige outfit is very old money-coded.（他一身低调的米色穿搭很有老钱风。）"}
+    ];
+    podcastMemesEntries.forEach(entry=>{entry.part=entry.part||"词性待补"});
+    podcastSeedEntries.unshift(...podcastMemesEntries,...podcastBuffettEntries,...podcastFriendshipEntries);
     podcastSeedEntries.forEach(entry=>{entry.part=entry.part||podcastParts[entry.id]||"词性待补"});
     const podcastEpisodeSummaries={[`${podcastShow}\u0000${podcastEpisode}`]:{overview:"“活人感”不是一个固定英文单词，而是一组从“真实本质”到“未经包装”，再到“有生活痕迹、让人产生共鸣”的表达。核心词优先记 human、real、authentic、genuine；描述照片和内容时用 unfiltered、uncurated、unpolished、organic；描述家和空间时用 lived-in；描述人的亲和力时用 relatable。",tip:"语气提醒：uncurated、unpolished 强调自然，不等于 low quality；unfiltered 形容人或说话方式时，偶尔会带“不加掩饰、过于直接”的负面意味。persona 则更偏“经营出来的人设”。"}};
     const podcastFriendshipSummary={overview:"这一期用一条线就能串起来：相识（hit it off、be on the same wavelength、click 的一见如故）→ 相处（fast friend 的 fast 是“坚定”、ride or die 的死党、慢热的 slow-burn friendship）→ 走散（grow apart、drift apart、lose touch，还有那句没人有错的 Life happens）→ 破裂（falling-out、not on speaking terms，严重到 betrayal、backstabbing、hurt）→ 修复（clear the air 把话说开、hear someone out、own up to it 认错、repair / mend、reconcile 和解）→ 放下（forgive、let go、move on，make peace with what happened）。最后的落点是：reconciliation 不一定意味着回到从前，友情不一定要天长地久才算数。",tip:"语气提醒：fast friend 的 fast 是“坚定”而非“快”；“心结”别说 a knot in my heart，地道说法是 unresolved issue，而 a knot in my stomach 只是紧张焦虑；背后捅刀是 stab someone in the back，介词用 in 不用 on；grow apart 和 drift apart 都强调“没人做错”，用时别带指责意味。"};
@@ -935,6 +959,74 @@
         ]}
       ]};
     podcastEpisodeSummaries[`${podcastShow}\u0000${podcastBuffettEpisode}`]=podcastBuffettSummary;
+    const podcastMemesSummary={
+      overview:"2026 年的网络热梗可以分成三股潮流：一是对 AI 的调侃与反弹（That's so AI、polyester、AI;DR），二是对真实故事的渴望（lore、lore dump），三是 TikTok 式的圈内暗号和造词（7 × 7 = 49、-coded）。此外还有几个年度名场面和情绪标签：lowkenuinely 把 lowkey 和 genuinely 拼在一起，cortisol spike 把压力激素变成计量单位，unc 用来调侃落伍的人，McDonald's CEO Burger Bite 则是 3 月刷屏的试吃名场面。",
+      tip:"语气提醒：That's so AI 和 polyester 都带吐槽意味，用来形容内容虚假、尴尬、缺乏灵魂；AI;DR 是模仿 TL;DR 的玩笑式缩写；lowkenuinely 是故意拼在一起的混成词，正式场合还是用 genuinely；unc、7 × 7 = 49 和 -coded 都属于圈内暗号，用的时候要看对象。",
+      body:[
+        {kicker:"01 · AI boom and backlash",heading:"AI 热潮与反弹｜AI boom and backlash",paragraphs:[
+          "2026 年，AI 的爆发不仅改变了我们的生活，也重塑了网络语言。面对铺天盖地的 AI 内容，美国年轻人一边用 [[That's so AI]] 吐槽“太假、太尴尬、太诡异”，一边用 [[polyester]] 形容那些毫无灵魂、刻意迎合算法的文化产品和精心经营的人设。",
+          "[[That's so AI]] 不再单纯指代人工智能，而是词义泛化，可以用来表达虚假、尴尬或诡异。现实生活中，任何显得不自然、剧本痕迹过重，或者有违人类常识的事物，都可以用一句 [[That's so AI]] 来吐槽。",
+          "[[polyester]] 本义是“涤纶、聚酯纤维”。由于它常让人联想到塑料质感、不透气和流水线生产，网友现在用它来形容虚假、缺乏灵魂、刻意迎合算法的文化产品或人设。比如，说一部电影“太 polyester 了”，意思就是它毫无灵魂、商业化痕迹过重，像是流水线上粗制滥造出来的产品。",
+          "看到一看就是 AI 生成的内容，网友则会甩出一句 [[AI;DR]]。它模仿大家熟悉的 [[TL;DR]]（too long; didn't read，太长了，没看），意思是“AI 写的，懒得看”。"
+        ],quotes:[
+          {en:"That influencer's apology feels so AI.",zh:"那个网红的道歉太 AI 了——虚假、尴尬又不自然。",note:"用法：[[That's so AI]] 也可以单独成句，相当于“这也太 AI 了吧”。"},
+          {en:"This movie feels so polyester.",zh:"这部电影太 polyester 了——毫无灵魂、商业化痕迹过重，像是流水线上粗制滥造出来的产品。"},
+          {en:"TL;DR = Too long; didn't read（太长了，没看）",zh:"AI;DR = AI; didn't read（AI 写的，懒得看）",note:"从 TL;DR 到 [[AI;DR]]，多了一个字母，吐槽的是 AI 生成的长篇大论。"}
+        ]},
+        {kicker:"02 · Lore & Lore Dumps",heading:"Lore & Lore Dumps｜爆料、吃瓜、深扒背景故事",paragraphs:[
+          "面对大量泛滥的 AI 垃圾内容，网友们反而越来越渴望听到有故事、有细节的内容。随着多集连载式视频叙事越来越受欢迎，[[lore]] 和 [[lore dump]] 也在今年迅速走红。",
+          "[[lore]] 指故事、背景、传说、八卦；[[lore dump]] 指一股脑儿地分享大量背景故事、个人往事或八卦，也可以说 [[lore dumping]]。"
+        ],quotes:[
+          {en:"Drop the lore on XYZ.",zh:"快给我们讲讲这件事的来龙去脉！快爆料！",note:"表达：[[drop the lore on XYZ]]，把 XYZ 换成你想听的那件事或那个人。"},
+          {en:"Realizing my friend has lore",zh:"聊着聊着，突然发现自己的朋友竟然还有一段不为人知的精彩往事。"},
+          {en:"What's the lore?",zh:"这背后有什么故事？到底有什么瓜？"},
+          {en:"She did a 20-minute lore dump about her college years.",zh:"她用 20 分钟把大学往事一股脑儿全讲了。"}
+        ]},
+        {kicker:"03 · Lowkenuinely",heading:"Lowkenuinely｜说真的、真的有点儿",paragraphs:[
+          "今年爆红的混成词 [[lowkenuinely]] 把 [[lowkey]]（低调地、暗戳戳地、有点儿）和 [[genuinely]]（真诚地、真的）两个词强行拼合在了一起，发音是 /ˌloʊˈkɛnjuɪnli/。",
+          "它可以像 really、very 或 extremely 一样用来加强语气，却又带着一种不动声色、轻描淡写的感觉，经常出现在不动声色的真心话或吐槽里。"
+        ],quotes:[
+          {en:"I am lowkenuinely tired of this trend.",zh:"说真的，我已经有点受够这个潮流了。",note:"语气提醒：[[lowkenuinely]] 是刻意拼在一起的网络混成词，正式写作里还是用 genuinely 或 lowkey。"}
+        ]},
+        {kicker:"04 · Cortisol Spike",heading:"Cortisol Spike｜皮质醇飙升、压力山大",paragraphs:[
+          "Z 世代把人体主要的压力激素之一 [[cortisol]]（皮质醇）变成了衡量日常情绪和压力的计量单位。[[cortisol spike]] 被用来夸张地形容突然袭来的替人尴尬、震惊或轻微恐慌。",
+          "它还催生了两个形容性格和状态的流行标签：[[high cortisol]] 指容易焦虑、动不动就应激、紧绷感十足；[[low cortisol]] 指情绪稳定、不为外界所扰、松弛感拉满。"
+        ],quotes:[
+          {en:"Watching that awkward clip gave me a cortisol spike.",zh:"看那个尴尬视频让我皮质醇飙升（替人尴尬到不行）。"},
+          {en:"She's so high cortisol—she panics over every tiny email.",zh:"她太容易焦虑了，一封小邮件都能让她应激。"},
+          {en:"Nothing bothers him; he's so low cortisol.",zh:"什么都不影响他，他松弛感拉满。"}
+        ]},
+        {kicker:"05 · Unc",heading:"Unc｜大叔，你落伍了",paragraphs:[
+          "[[unc]] 是 uncle 的缩写。年轻人用它来调侃那些显得上了年纪、不够酷、跟不上潮流的人。当然，你不一定真的年纪大才会被叫作 unc——这个词也可以用来形容女性。",
+          "常见搭配 [[giving unc vibes]] 意思是“很有大叔感”，通常用来吐槽某样东西显得过时。"
+        ],quotes:[
+          {en:"You still use Facebook? Okay, unc.",zh:"你还在用 Facebook？好吧，大叔。"},
+          {en:"Her sandals are giving major unc vibes.",zh:"她穿的凉鞋很有大叔感（指过时了）。"}
+        ]},
+        {kicker:"06 · McDonald's CEO Burger Bite",heading:"McDonald's CEO Burger Bite｜麦当劳 CEO 试吃汉堡",paragraphs:[
+          "2026 年 3 月，麦当劳 CEO 试吃公司新推出的 Big Arch 汉堡的视频火遍全网。原因竟然是他张开了大大的嘴，看似要咬下一大口，结果却只咬了那么一丁点儿。这个名场面被网友称为 [[McDonald's CEO Burger Bite]]。",
+          "汉堡王、温迪汉堡和 A&W 等竞争品牌的高管也纷纷加入这场网络狂欢，用大口享用自家汉堡的方式来回应。"
+        ],quotes:[
+          {en:"The McDonald's CEO Burger Bite became a meme overnight.",zh:"麦当劳 CEO 试吃汉堡的名场面一夜之间成了梗。"}
+        ]},
+        {kicker:"07 · 7 × 7 = 49",heading:"7 × 7 = 49｜绝美、颜值爆表",paragraphs:[
+          "TikTok 文化一向热衷于创造密码式黑话，通过圈内暗号在“懂的人”和“圈外人”之间制造信息差。2026 年，在评论区打出一个简单的乘法算式 [[7 × 7 = 49]]，竟然成了一种表达高度赞美的方式，意思是“绝美、颜值爆表”。"
+        ],quotes:[
+          {en:"This outfit is giving 7×7=49.",zh:"这身穿搭简直绝了！"},
+          {en:"Her makeup today? 7×7=49.",zh:"她今天的妆容？完美到无可挑剔！"},
+          {en:"She didn't just eat. She 7×7=49.",zh:"她何止是惊艳，简直是美出了新高度！"}
+        ]},
+        {kicker:"08 · -Coded",heading:"-Coded｜自带某种属性",paragraphs:[
+          "在一个词后面加上 [[-coded]]，是当下流行的一种英语造词方式，用来形容某人或某物虽然不一定真正属于某个类别，却自带某种气质、风格或属性。",
+          "今年常见的说法有：[[me-coded]]（长在我的审美上、太有我的风格了、简直就是我）、[[cortisol-coded]]（自带紧绷感、让人感觉压力山大）、[[main character-coded]]（自带主角光环、很有主角既视感）和 [[old money-coded]]（自带老钱风气质、低调贵气）。"
+        ],quotes:[
+          {en:"That song is so me-coded.",zh:"那首歌简直就是我的写照。"},
+          {en:"That crowded office is so cortisol-coded.",zh:"那个拥挤的办公室让人压力山大。"},
+          {en:"She walked in looking totally main character-coded.",zh:"她一走进来就自带主角光环。"},
+          {en:"His quiet beige outfit is very old money-coded.",zh:"他一身低调的米色穿搭很有老钱风。"}
+        ]}
+      ]};
+    podcastEpisodeSummaries[`${podcastShow}\u0000${podcastMemesEpisode}`]=podcastMemesSummary;
     let podcastEntries=[...podcastSeedEntries];
     // 两级导航：播客（show）→ 单集（episode）→ 该期词条。数据只来自 podcastEntries，新增播客或单集无需改代码。
     function podcastIndex(){const shows=new Map();podcastEntries.forEach(entry=>{if(!shows.has(entry.show))shows.set(entry.show,{name:entry.show,count:0,episodes:new Map()});const show=shows.get(entry.show);show.count+=1;if(!show.episodes.has(entry.episode))show.episodes.set(entry.episode,{name:entry.episode,count:0});show.episodes.get(entry.episode).count+=1});const list=[...shows.values()].sort((a,b)=>a.name.localeCompare(b.name,"zh-CN"));list.forEach(show=>{show.episodeList=[...show.episodes.values()]});return list}
