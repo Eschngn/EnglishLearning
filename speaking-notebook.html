@@ -38,6 +38,11 @@
   <script>
     // 数组按添加时间倒序排列（最新的在最前面），显示时直接按数组顺序展示。
     const words = [
+      {type:"word",word:"committed",ipa:"/kəˈmɪtɪd/",part:"形容词 adjective",meaning:"尽心尽责的；全心投入的；坚定的；忠诚的（也作 commit 的过去式和过去分词；be committed to 后接名词或动名词）",scene:"形容对工作、关系或目标的投入与坚持",example:"She is a committed teacher who always goes the extra mile for her students.",translation:"她是一位尽心尽责的老师，总是为学生多付出一些。"},
+      {type:"phrase",word:"around the corner",ipa:"/əˈraʊnd ðə ˈkɔːrnər/",part:"短语 prepositional phrase",meaning:"即将来临；临近；在拐角处；在附近（既可指空间上在街角附近，也可指时间上某事很快就要发生）",scene:"期待即将到来的节日、变化或描述附近位置",example:"My birthday is just around the corner, so I’m planning a small dinner with friends.",translation:"我的生日马上就要到了，所以我正打算和朋友们吃顿小晚餐。"},
+      {type:"phrase",word:"make it to（make it all the way to）",ipa:"/meɪk ɪt tuː/ · /meɪk ɪt ɔːl ðə weɪ tuː/",part:"短语 verb phrase",meaning:"及时赶到；成功参加／到达；一路到达（make it to + 地点或活动；make it all the way to 强调一路坚持到某处或达到终点）",scene:"谈论能否赶到某地、参加活动或一路完成某事",example:"Traffic was terrible, but we still made it to the airport on time.\nShe made it all the way to the top of the mountain before sunset.",translation:"交通糟透了，但我们还是准时赶到了机场。\n她在日落前一路爬到了山顶。"},
+      {type:"phrase",word:"give it a shot",ipa:"/ɡɪv ɪt ə ʃɑːt/",part:"短语 verb phrase",meaning:"试一试；试试看（口语表达，相当于 give it a try；shot 在这里是“尝试”的意思）",scene:"鼓励自己或别人尝试新事物",example:"I’ve never tried rock climbing before, but I’ll give it a shot.",translation:"我以前从没试过攀岩，但我会试试看。"},
+      {type:"phrase",word:"on my own",ipa:"/ɑːn maɪ ˈoʊn/",part:"短语 adverbial phrase",meaning:"独自；靠我自己；独立地（强调没有他人陪伴或帮助；人称随主语变化：on your / his / her / our / their own）",scene:"说明独自行动或独立完成某事",example:"I’m learning to cook on my own, and I actually enjoy it.",translation:"我正在学着自己做饭，而且实际上还挺享受的。"},
       {type:"word",word:"snowfall",ipa:"/ˈsnoʊfɔːl/",part:"名词 noun",meaning:"降雪；降雪量；下雪（天气或降雪这一现象通常不可数）",scene:"谈论天气、降雪量与冬季景象",example:"The snowfall last night covered the whole street.",translation:"昨晚的降雪覆盖了整条街道。"},
       {type:"word",word:"precious",ipa:"/ˈpreʃəs/",part:"形容词 adjective",meaning:"宝贵的；珍贵的；珍爱的；也可形容宝石、金属等贵重",scene:"形容值得珍惜的人、时间、回忆或物品",example:"These old photos are very precious to our family.",translation:"这些老照片对我们家来说非常珍贵。"},
       {type:"word",word:"productive",ipa:"/prəˈdʌktɪv/",part:"形容词 adjective",meaning:"高效的；富有成效的；多产的",scene:"评价工作、学习的状态或某段时间的成果",example:"I had a really productive morning—I finished two reports before lunch.",translation:"我上午效率很高——午饭前完成了两份报告。"},
@@ -307,7 +312,7 @@
       {type:"word",word:"vocabulary",ipa:"/vəˈkæbjəleri/",part:"名词 noun",meaning:"词汇；词汇量；某一领域或某个人使用的全部词语",scene:"语言学习",example:"Reading regularly is a great way to build your vocabulary.",translation:"坚持阅读是扩大词汇量的好方法。"},
       {type:"word",word:"phrase",ipa:"/freɪz/",part:"名词 noun",meaning:"短语；词组；成语；说法；（音乐或语言中的）短句；措辞；表达方式",scene:"语言表达与语法",example:"“Take your time” is a useful phrase when you want someone to relax.",translation:"当你想让别人放轻松时，“Take your time” 是一个很实用的说法。"},
       {type:"phrase",word:"keep track of",ipa:"/kiːp træk əv/",part:"短语 phrasal verb",meaning:"记录；掌握……的动态；持续了解；留意并跟踪",scene:"记录与管理信息",example:"I use an app to keep track of my new vocabulary.",translation:"我用一个应用来记录新学的词汇。"},
-      {type:"phrase",word:"set up",ipa:"/set ʌp/",part:"短语 phrasal verb",meaning:"建立；设立；安装；设置；安排；准备好；陷害（具体含义取决于语境）",scene:"准备、安装与安排",example:"I need a few minutes to set up the equipment before the class starts.",translation:"上课前我需要几分钟把设备安装好。"},
+      {type:"phrase",word:"set up",ipa:"/set ʌp/",part:"短语 phrasal verb",meaning:"建立；设立；安装；设置；安排；准备好；陷害；为某人牵线介绍（set sb up with sb：给某人介绍对象或安排某人认识某人）（具体含义取决于语境）",scene:"准备、安装、安排，或为朋友牵线介绍",example:"I need a few minutes to set up the equipment before the class starts.\nMy friend tried to set me up with her coworker, but I was too busy to go on a date.",translation:"上课前我需要几分钟把设备安装好。\n我朋友想把我介绍给她的同事，但我太忙了，没时间去约会。"},
       {type:"phrase",word:"replace...with...",ipa:"/rɪˈpleɪs ... wɪð .../",part:"短语 verb pattern",meaning:"用……替换……；把……换成……",scene:"替换物品或做法",example:"Try to replace sugary drinks with water.",translation:"试着用水代替含糖饮料。"},
       {type:"phrase",word:"over time",ipa:"/ˈoʊvɚ taɪm/",part:"短语 adverbial phrase",meaning:"随着时间的推移；久而久之；经过一段时间",scene:"描述长期变化",example:"Your listening skills will improve over time if you practice regularly.",translation:"如果坚持练习，随着时间推移，你的听力会提高。"},
       {type:"phrase",word:"morning rush",ipa:"/ˈmɔːrnɪŋ rʌʃ/",part:"短语 noun phrase",meaning:"早高峰；早晨的交通拥堵时段；早晨出门前后的忙乱时段",scene:"通勤与日常安排",example:"I leave home early to avoid the morning rush.",translation:"我早点出门，以避开早高峰。"},
@@ -349,6 +354,11 @@
     ];
     // 单词展示高频搭配，词组展示相近表达或常用句型。
     const learningNotes = {
+      "committed":["be committed to doing something（致力于做某事；to 是介词，后接动名词）","a committed teacher / partner（尽心尽责的老师／忠诚的伴侣）","remain committed to something（继续坚持某事；始终投入）"],
+      "around the corner":["just around the corner（就在拐角处；马上就要到来）","summer is around the corner（夏天快到了）","a café around the corner（拐角处的一家咖啡馆）"],
+      "make it to（make it all the way to）":["make it to the party / meeting（赶得上聚会／会议）","make it all the way to the top（一路到达顶端）","make it to + 地点（赶到某地；成功抵达）"],
+      "give it a shot":["give something a shot（试一试某事）","give it a try（试一试；意思相同）","take a shot at doing something（尝试做某事）"],
+      "on my own":["live on my own（独自生活）","do something on my own（独自／独立做某事）","on one’s own（独自；独立；反身代词随主语变化）"],
       "snowfall":["heavy snowfall（大雪；大量降雪）","light snowfall（小雪）","a snowfall of ten centimeters（十厘米的降雪量）"],
       "precious":["precious time（宝贵的时间）","precious memories（珍贵的回忆）","precious metals / stones（贵金属／宝石）"],
       "productive":["a productive day（高效的一天）","productive discussion（富有成效的讨论）","make productive use of time（高效利用时间）"],
@@ -490,7 +500,7 @@
       "vocabulary":["build your vocabulary（扩大词汇量）","a wide vocabulary（词汇量丰富）","technical vocabulary（专业词汇）"],
       "phrase":["a useful phrase（实用的短语）","a common phrase（常见说法）","phrase something carefully（谨慎措辞）"],
       "keep track of":["keep track of expenses（记录开支）","keep track of progress（跟踪进度）","lose track of time（忘记时间）"],
-      "set up":["set up an account（开设账户）","set up a meeting（安排会议）","set something up（安装或设置某物）"],
+      "set up":["set up an account（开设账户）","set up a meeting（安排会议）","set something up（安装或设置某物）","set someone up with someone（给某人牵线介绍；安排某人跟某人约会）"],
       "build up":["build up my strength（增强我的力量）","build up your stamina（增强耐力）","build up confidence（建立自信）"],
       "replace...with...":["replace A with B（用 B 替换 A）","replace sugar with honey（用蜂蜜代替糖）","replace an old habit with a new one（用新习惯替代旧习惯）"],
       "over time":["change over time（随着时间改变）","improve over time（逐渐改善）","over a period of time（经过一段时间）"],
@@ -589,6 +599,7 @@
       "work through":["work through a problem（解决问题）","work through difficulties（克服困难）","work through a checklist（逐项完成清单）"],
     };
     const wordForms = {
+      "committed":["commit（动词：承诺；投入；犯错）","commitment（名词：承诺；投入；奉献）","committing（现在分词：双写 t）"],
       "snowfall":["snow（名词：雪；动词：下雪）","snowy（形容词：下雪的；多雪的）"],
       "precious":["preciously（副词：珍贵地；过度讲究地）","preciousness（名词：珍贵；宝贵）"],
       "productive":["productively（副词：高效地；富有成效地）","productivity（名词：生产力；生产率；效率）","counterproductive（形容词：适得其反的；起反作用的）"],
