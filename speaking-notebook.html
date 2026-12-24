@@ -38,6 +38,11 @@
   <script>
     // 数组按添加时间倒序排列（最新的在最前面），显示时直接按数组顺序展示。
     const words = [
+      {type:"phrase",word:"fit",ipa:"/fɪt/",part:"动词 / 形容词 / 名词 verb / adjective / noun",meaning:"v. 适合；合身；使适合；安置；adj. 适合的；健康的；合身的；n. 适合；合身；匹配",scene:"谈论某物是否适合某人、某职位或某种用途",example:"This job is a good fit for someone who enjoys working with people.",translation:"这份工作很适合喜欢与人打交道的人。"},
+      {type:"phrase",word:"sit untouched",ipa:"/sɪt ʌnˈtʌtʃt/",part:"短语 verb phrase",meaning:"一直没被动过；原封不动地放着；无人问津（指物品或食物放在那里未被使用、未被处理）",scene:"描述东西摆在原处没人动，或计划、问题一直被搁置",example:"The cake sat untouched on the table because everyone was too full.",translation:"因为大家都太饱了，蛋糕放在桌上一直没被动过。"},
+      {type:"phrase",word:"work up",ipa:"/wɝːk ʌp/",part:"短语 phrasal verb",meaning:"逐渐建立起（勇气、信心、热情等）；激起；鼓足（常与 courage / the nerve / an appetite 搭配）",scene:"表达鼓起勇气做某事或逐渐产生某种情绪",example:"I finally worked up the courage to ask her out.",translation:"我终于鼓起勇气约她出去了。"},
+      {type:"phrase",word:"would like somebody to do something",ipa:"/wʊd laɪk ˈsʌmbədi tə duː ˈsʌmθɪŋ/",part:"句型 pattern",meaning:"希望／想要某人做某事（比 want somebody to do something 更礼貌、委婉；somebody 可用具体人称代替，如 me / him）",scene:"礼貌地表达希望别人做某事或提出请求",example:"I would like you to send me the report by Friday.",translation:"我希望你在周五之前把报告发给我。"},
+      {type:"phrase",word:"come across",ipa:"/kʌm əˈkrɔːs/",part:"短语 phrasal verb",meaning:"偶然遇到；碰见；无意中发现；给人以……的印象（come across as + 形容词／名词）",scene:"描述偶然发现某物、遇到某人，或给人留下的印象",example:"I came across an old photo while I was cleaning my desk.",translation:"我整理书桌时偶然发现了一张老照片。"},
       {type:"word",word:"committed",ipa:"/kəˈmɪtɪd/",part:"形容词 adjective",meaning:"尽心尽责的；全心投入的；坚定的；忠诚的（也作 commit 的过去式和过去分词；be committed to 后接名词或动名词）",scene:"形容对工作、关系或目标的投入与坚持",example:"She is a committed teacher who always goes the extra mile for her students.",translation:"她是一位尽心尽责的老师，总是为学生多付出一些。"},
       {type:"phrase",word:"around the corner",ipa:"/əˈraʊnd ðə ˈkɔːrnər/",part:"短语 prepositional phrase",meaning:"即将来临；临近；在拐角处；在附近（既可指空间上在街角附近，也可指时间上某事很快就要发生）",scene:"期待即将到来的节日、变化或描述附近位置",example:"My birthday is just around the corner, so I’m planning a small dinner with friends.",translation:"我的生日马上就要到了，所以我正打算和朋友们吃顿小晚餐。"},
       {type:"phrase",word:"make it to（make it all the way to）",ipa:"/meɪk ɪt tuː/ · /meɪk ɪt ɔːl ðə weɪ tuː/",part:"短语 verb phrase",meaning:"及时赶到；成功参加／到达；一路到达（make it to + 地点或活动；make it all the way to 强调一路坚持到某处或达到终点）",scene:"谈论能否赶到某地、参加活动或一路完成某事",example:"Traffic was terrible, but we still made it to the airport on time.\nShe made it all the way to the top of the mountain before sunset.",translation:"交通糟透了，但我们还是准时赶到了机场。\n她在日落前一路爬到了山顶。"},
@@ -354,6 +359,11 @@
     ];
     // 单词展示高频搭配，词组展示相近表达或常用句型。
     const learningNotes = {
+      "fit":["a good fit for（非常适合……的人或事物）","be a perfect fit for（非常适合……；与……完美匹配）","fit in（融入；适应）"],
+      "sit untouched":["leave something untouched（让某物保持原样；不碰某物）","sit unused（闲置着；未被使用）","remain untouched（保持原样；未受影响）"],
+      "work up":["work up the courage to do something（鼓起勇气做某事）","work up the nerve to do something（鼓起勇气做某事；nerve 指勇气、胆量）","work up an appetite（渐渐有了胃口；通过活动激起食欲）"],
+      "would like somebody to do something":["would like to do something（想要做某事）","would like somebody to do something（希望某人做某事；比 want 更委婉）","Would you like me to ...?（要我……吗？用于主动提供帮助）"],
+      "come across":["come across something / somebody（偶然发现某物／遇到某人）","come across as + 形容词（给人……的印象）","run into somebody（偶然遇见某人；侧重遇到人）"],
       "committed":["be committed to doing something（致力于做某事；to 是介词，后接动名词）","a committed teacher / partner（尽心尽责的老师／忠诚的伴侣）","remain committed to something（继续坚持某事；始终投入）"],
       "around the corner":["just around the corner（就在拐角处；马上就要到来）","summer is around the corner（夏天快到了）","a café around the corner（拐角处的一家咖啡馆）"],
       "make it to（make it all the way to）":["make it to the party / meeting（赶得上聚会／会议）","make it all the way to the top（一路到达顶端）","make it to + 地点（赶到某地；成功抵达）"],
@@ -599,6 +609,7 @@
       "work through":["work through a problem（解决问题）","work through difficulties（克服困难）","work through a checklist（逐项完成清单）"],
     };
     const wordForms = {
+      "fit":["fit / fitted（过去式／过去分词；英式常用 fitted，美式常作 fit）","fits（第三人称单数）","fitting（现在分词；形容词：合适的）"],
       "committed":["commit（动词：承诺；投入；犯错）","commitment（名词：承诺；投入；奉献）","committing（现在分词：双写 t）"],
       "snowfall":["snow（名词：雪；动词：下雪）","snowy（形容词：下雪的；多雪的）"],
       "precious":["preciously（副词：珍贵地；过度讲究地）","preciousness（名词：珍贵；宝贵）"],
