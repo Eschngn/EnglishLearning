@@ -38,6 +38,12 @@
   <script>
     // 数组按添加时间倒序排列（最新的在最前面），显示时直接按数组顺序展示。
     const words = [
+      {type:"word",word:"atmosphere",ipa:"/ˈætməsfɪr/",part:"名词 noun",meaning:"气氛；氛围；大气；大气层；（某地的）环境情调",scene:"描述场所、活动或人际氛围",example:"The café has a warm and relaxed atmosphere, so I often study there.",translation:"这家咖啡馆氛围温馨轻松，所以我经常在那里学习。"},
+      {type:"word",word:"steady",ipa:"/ˈstedi/",part:"形容词 adjective",meaning:"稳定的；平稳的；稳步的；持续的；沉着的；可靠的（也可作动词：使稳定；使平稳）",scene:"描述增长、进步、节奏或人的状态",example:"She has made steady progress in English since she started practicing every day.",translation:"自从她开始每天练习以来，英语一直在稳步进步。"},
+      {type:"word",word:"reflect",ipa:"/rɪˈflekt/",part:"动词 verb",meaning:"反映；表现；反射（光、热等）；深思；反省（reflect on something：认真思考或反省某事）",scene:"谈论思考反省，或描述事物反映某种情况",example:"The survey reflects how young people really feel about their jobs.",translation:"这项调查反映了年轻人对自己工作的真实感受。"},
+      {type:"phrase",word:"can't help but do something",ipa:"/kænt help bʌt duː ˈsʌmθɪŋ/",part:"句型 pattern",meaning:"忍不住做某事；不由自主地做某事（后面直接接动词原形；也可说 can't help doing something）",scene:"表达情不自禁或无法控制的反应",example:"I can’t help but smile whenever I see my dog waiting at the door.",translation:"每次看到我的狗在门口等我，我都忍不住笑出来。"},
+      {type:"phrase",word:"get into the habit of doing something",ipa:"/ɡet ˈɪntu ðə ˈhæbɪt əv ˈduːɪŋ ˈsʌmθɪŋ/",part:"短语 verb phrase",meaning:"养成做某事的习惯；开始习惯做某事（of 后接动名词）",scene:"谈论培养新习惯与日常安排",example:"I’ve gotten into the habit of reviewing new words before bed.",translation:"我已经养成了睡前复习新单词的习惯。"},
+      {type:"phrase",word:"think ... through",ipa:"/θɪŋk ... θruː/",part:"短语 phrasal verb",meaning:"把……彻底想清楚；全面考虑（某事）；仔细权衡（名词或代词放在 think 和 through 之间，如 think it through）",scene:"在做决定或采取行动前认真考虑",example:"Don’t rush into a decision—take some time to think it through.",translation:"别急着做决定——花点时间把它想清楚。"},
       {type:"word",word:"fit",ipa:"/fɪt/",part:"动词 / 形容词 / 名词 verb / adjective / noun",meaning:"v. 适合；合身；使适合；安置；adj. 适合的；健康的；合身的；n. 适合；合身；匹配",scene:"谈论某物是否适合某人、某职位或某种用途",example:"This job is a good fit for someone who enjoys working with people.",translation:"这份工作很适合喜欢与人打交道的人。"},
       {type:"phrase",word:"sit untouched",ipa:"/sɪt ʌnˈtʌtʃt/",part:"短语 verb phrase",meaning:"一直没被动过；原封不动地放着；无人问津（指物品或食物放在那里未被使用、未被处理）",scene:"描述东西摆在原处没人动，或计划、问题一直被搁置",example:"The cake sat untouched on the table because everyone was too full.",translation:"因为大家都太饱了，蛋糕放在桌上一直没被动过。"},
       {type:"phrase",word:"work up",ipa:"/wɝːk ʌp/",part:"短语 phrasal verb",meaning:"逐渐建立起（勇气、信心、热情等）；激起；鼓足（常与 courage / the nerve / an appetite 搭配）",scene:"表达鼓起勇气做某事或逐渐产生某种情绪",example:"I finally worked up the courage to ask her out.",translation:"我终于鼓起勇气约她出去了。"},
@@ -359,6 +365,12 @@
     ];
     // 单词展示高频搭配，词组展示相近表达或常用句型。
     const learningNotes = {
+      "atmosphere":["a relaxed / friendly atmosphere（轻松／友好的氛围）","create a warm atmosphere（营造温馨的氛围）","set the tone / atmosphere（定下基调／营造气氛）"],
+      "steady":["make steady progress（取得稳步进展）","a steady job / income（稳定的工作／收入）","keep a steady pace（保持稳定的节奏）"],
+      "reflect":["reflect on something（认真思考／反省某事）","reflect on what happened（反思发生了什么）","be reflected in something（反映在某事中）"],
+      "can't help but do something":["can’t help doing something（忍不住做某事；后接动名词）","can’t help but laugh（忍不住笑）","can’t stop myself from doing something（无法阻止自己做某事）"],
+      "get into the habit of doing something":["get into the habit of doing something（养成做某事的习惯）","form / develop a habit（养成习惯；较正式）","break the habit of doing something（改掉做某事的习惯）"],
+      "think ... through":["think it through（把它想清楚）","think something through carefully（仔细考虑某事）","think over something（仔细考虑某事）"],
       "fit":["a good fit for（非常适合……的人或事物）","be a perfect fit for（非常适合……；与……完美匹配）","fit in（融入；适应）"],
       "sit untouched":["leave something untouched（让某物保持原样；不碰某物）","sit unused（闲置着；未被使用）","remain untouched（保持原样；未受影响）"],
       "work up":["work up the courage to do something（鼓起勇气做某事）","work up the nerve to do something（鼓起勇气做某事；nerve 指勇气、胆量）","work up an appetite（渐渐有了胃口；通过活动激起食欲）"],
@@ -609,6 +621,8 @@
       "work through":["work through a problem（解决问题）","work through difficulties（克服困难）","work through a checklist（逐项完成清单）"],
     };
     const wordForms = {
+      "steady":["steadily（副词：稳定地；平稳地）","steadiness（名词：稳定；平稳）","unsteady（形容词：不稳的；摇晃的）"],
+      "reflect":["reflection（名词：反映；反思；倒影）","reflective（形容词：反思的；反光的）","reflectively（副词：沉思地）"],
       "fit":["fit / fitted（过去式／过去分词；英式常用 fitted，美式常作 fit）","fits（第三人称单数）","fitting（现在分词；形容词：合适的）"],
       "committed":["commit（动词：承诺；投入；犯错）","commitment（名词：承诺；投入；奉献）","committing（现在分词：双写 t）"],
       "snowfall":["snow（名词：雪；动词：下雪）","snowy（形容词：下雪的；多雪的）"],
